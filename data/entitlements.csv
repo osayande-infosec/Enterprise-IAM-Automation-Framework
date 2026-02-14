@@ -1,0 +1,23 @@
+employee_id,email,entitlement_type,entitlement_name,granted_date,granted_by,last_used,system
+EMP-1001,alice.johnson@contoso.com,AD Group,GRP-Engineering,2025-03-15,AutoProvision,2026-02-12,Active Directory
+EMP-1001,alice.johnson@contoso.com,AD Group,GRP-DevTools,2025-03-15,AutoProvision,2026-02-10,Active Directory
+EMP-1001,alice.johnson@contoso.com,AD Group,GRP-GitAccess,2025-03-15,AutoProvision,2026-02-12,Active Directory
+EMP-1001,alice.johnson@contoso.com,App Access,Jira-Developer,2025-03-16,AutoProvision,2026-02-11,Jira
+EMP-1002,bob.smith@contoso.com,AD Group,GRP-Engineering,2023-06-01,AutoProvision,2026-02-13,Active Directory
+EMP-1002,bob.smith@contoso.com,AD Group,GRP-ProdReadOnly,2023-08-15,Manual-IT,2026-02-13,Active Directory
+EMP-1002,bob.smith@contoso.com,App Access,AWS-DevAccess,2023-09-01,Manual-IT,2026-02-12,AWS
+EMP-1002,bob.smith@contoso.com,App Access,GitHub-Maintainer,2023-06-02,AutoProvision,2026-02-13,GitHub
+EMP-1004,dave.brown@contoso.com,AD Group,GRP-Finance,2024-09-01,AutoProvision,2026-02-11,Active Directory
+EMP-1004,dave.brown@contoso.com,App Access,SAP-Viewer,2024-09-02,AutoProvision,2026-02-10,SAP
+EMP-1004,dave.brown@contoso.com,App Access,PowerBI-User,2024-09-02,AutoProvision,2026-02-09,PowerBI
+EMP-1005,eve.davis@contoso.com,AD Group,GRP-Finance,2022-11-20,AutoProvision,2026-02-13,Active Directory
+EMP-1005,eve.davis@contoso.com,AD Group,GRP-AP-Processing,2022-11-20,AutoProvision,2026-02-13,Active Directory
+EMP-1005,eve.davis@contoso.com,AD Group,GRP-AP-Approver,2023-06-15,Manual-IT,2026-02-12,Active Directory
+EMP-1005,eve.davis@contoso.com,App Access,SAP-AP-Entry,2022-11-21,AutoProvision,2026-02-13,SAP
+EMP-1005,eve.davis@contoso.com,App Access,Concur-Approver-L1,2023-06-15,Manual-IT,2026-01-28,Concur
+EMP-1008,henry.wilson@contoso.com,AD Group,GRP-InfoSec,2023-10-15,AutoProvision,2026-02-10,Active Directory
+EMP-1008,henry.wilson@contoso.com,AD Group,GRP-SOC,2023-10-15,AutoProvision,2026-02-10,Active Directory
+EMP-1008,henry.wilson@contoso.com,App Access,Splunk-Analyst,2023-10-16,AutoProvision,2026-02-10,Splunk
+EMP-1013,mia.robinson@contoso.com,AD Group,GRP-IT,2025-08-18,AutoProvision,2025-10-31,Active Directory
+EMP-1013,mia.robinson@contoso.com,AD Group,GRP-HelpDesk,2025-08-18,AutoProvision,2025-10-31,Active Directory
+EMP-1013,mia.robinson@contoso.com,App Access,ServiceNow-IT,2025-08-19,AutoProvision,2025-10-30,ServiceNow

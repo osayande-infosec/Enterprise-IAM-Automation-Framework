@@ -1,0 +1,74 @@
+{
+  "mappings": [
+    {
+      "hr_title": "Software Engineer",
+      "department": "Engineering",
+      "ad_groups": ["GRP-Engineering", "GRP-DevTools", "GRP-GitAccess"],
+      "entra_roles": ["Cloud Application Developer"],
+      "app_entitlements": ["Jira-Developer", "Confluence-User", "GitHub-Contributor"],
+      "license": "ENTERPRISEPACK"
+    },
+    {
+      "hr_title": "Senior Software Engineer",
+      "department": "Engineering",
+      "ad_groups": ["GRP-Engineering", "GRP-DevTools", "GRP-GitAccess", "GRP-ProdReadOnly"],
+      "entra_roles": ["Cloud Application Developer"],
+      "app_entitlements": ["Jira-Developer", "Confluence-User", "GitHub-Maintainer", "AWS-DevAccess"],
+      "license": "ENTERPRISEPACK"
+    },
+    {
+      "hr_title": "Financial Analyst",
+      "department": "Finance",
+      "ad_groups": ["GRP-Finance", "GRP-ReportingTools"],
+      "entra_roles": ["Reports Reader"],
+      "app_entitlements": ["SAP-Viewer", "PowerBI-User", "Concur-Standard"],
+      "license": "ENTERPRISEPACK"
+    },
+    {
+      "hr_title": "AP Clerk",
+      "department": "Finance",
+      "ad_groups": ["GRP-Finance", "GRP-AP-Processing"],
+      "entra_roles": [],
+      "app_entitlements": ["SAP-AP-Entry", "Concur-Approver-L1"],
+      "license": "ENTERPRISEPACK"
+    },
+    {
+      "hr_title": "HR Business Partner",
+      "department": "Human Resources",
+      "ad_groups": ["GRP-HR", "GRP-EmployeeData"],
+      "entra_roles": ["User Administrator"],
+      "app_entitlements": ["Workday-HRBP", "ServiceNow-HR"],
+      "license": "ENTERPRISEPACK"
+    },
+    {
+      "hr_title": "IT Support Specialist",
+      "department": "IT",
+      "ad_groups": ["GRP-IT", "GRP-HelpDesk", "GRP-AssetMgmt"],
+      "entra_roles": ["Helpdesk Administrator"],
+      "app_entitlements": ["ServiceNow-IT", "SCCM-Operator", "Jira-ServiceDesk"],
+      "license": "ENTERPRISEPACK"
+    },
+    {
+      "hr_title": "Security Analyst",
+      "department": "Information Security",
+      "ad_groups": ["GRP-InfoSec", "GRP-SOC", "GRP-LogAccess"],
+      "entra_roles": ["Security Reader"],
+      "app_entitlements": ["Splunk-Analyst", "CrowdStrike-User", "ServiceNow-SecOps"],
+      "license": "ENTERPRISEPACK"
+    },
+    {
+      "hr_title": "Sales Representative",
+      "department": "Sales",
+      "ad_groups": ["GRP-Sales", "GRP-CRM"],
+      "entra_roles": [],
+      "app_entitlements": ["Salesforce-Standard", "LinkedIn-SalesNav", "Zoom-Pro"],
+      "license": "ENTERPRISEPACK"
+    }
+  ],
+  "default_mapping": {
+    "ad_groups": ["GRP-AllEmployees"],
+    "entra_roles": [],
+    "app_entitlements": ["Office365-Standard", "Teams-User"],
+    "license": "ENTERPRISEPACK"
+  }
+}

@@ -1,0 +1,16 @@
+employee_id,first_name,last_name,email,department,title,manager_email,start_date,status,location
+EMP-1001,Alice,Johnson,alice.johnson@contoso.com,Engineering,Software Engineer,bob.smith@contoso.com,2025-03-15,Active,New York
+EMP-1002,Bob,Smith,bob.smith@contoso.com,Engineering,Senior Software Engineer,carol.white@contoso.com,2023-06-01,Active,New York
+EMP-1003,Carol,White,carol.white@contoso.com,Engineering,VP Engineering,dave.brown@contoso.com,2021-01-10,Active,San Francisco
+EMP-1004,Dave,Brown,dave.brown@contoso.com,Finance,Financial Analyst,eve.davis@contoso.com,2024-09-01,Active,Chicago
+EMP-1005,Eve,Davis,eve.davis@contoso.com,Finance,AP Clerk,frank.garcia@contoso.com,2022-11-20,Active,Chicago
+EMP-1006,Frank,Garcia,frank.garcia@contoso.com,Human Resources,HR Business Partner,grace.lee@contoso.com,2023-02-14,Active,New York
+EMP-1007,Grace,Lee,grace.lee@contoso.com,IT,IT Support Specialist,henry.wilson@contoso.com,2024-07-01,Active,San Francisco
+EMP-1008,Henry,Wilson,henry.wilson@contoso.com,Information Security,Security Analyst,carol.white@contoso.com,2023-10-15,Active,New York
+EMP-1009,Iris,Martinez,iris.martinez@contoso.com,Sales,Sales Representative,jack.taylor@contoso.com,2025-01-06,Active,Chicago
+EMP-1010,Jack,Taylor,jack.taylor@contoso.com,Sales,Sales Representative,eve.davis@contoso.com,2024-04-22,Active,San Francisco
+EMP-1011,Karen,Anderson,karen.anderson@contoso.com,Engineering,Software Engineer,bob.smith@contoso.com,2026-02-10,Active,New York
+EMP-1012,Leo,Thomas,leo.thomas@contoso.com,Finance,Financial Analyst,eve.davis@contoso.com,2026-02-13,Active,Chicago
+EMP-1013,Mia,Robinson,mia.robinson@contoso.com,IT,IT Support Specialist,henry.wilson@contoso.com,2025-08-18,Terminated,San Francisco
+EMP-1014,Nathan,Clark,nathan.clark@contoso.com,Engineering,Software Engineer,bob.smith@contoso.com,2024-05-01,Transfer,New York
+EMP-1015,Olivia,Lewis,olivia.lewis@contoso.com,Human Resources,HR Business Partner,grace.lee@contoso.com,2025-11-01,Active,Chicago

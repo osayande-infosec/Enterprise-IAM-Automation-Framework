@@ -1,0 +1,12 @@
+certification_id,campaign,reviewer_email,employee_email,entitlement_name,decision,decision_date,comments
+CERT-2026Q1-001,Q1-2026,bob.smith@contoso.com,alice.johnson@contoso.com,GRP-Engineering,Certify,2026-01-20,Required for role
+CERT-2026Q1-002,Q1-2026,bob.smith@contoso.com,alice.johnson@contoso.com,GRP-DevTools,Certify,2026-01-20,Active usage confirmed
+CERT-2026Q1-003,Q1-2026,bob.smith@contoso.com,alice.johnson@contoso.com,Jira-Developer,Certify,2026-01-20,Daily use
+CERT-2026Q1-004,Q1-2026,carol.white@contoso.com,bob.smith@contoso.com,GRP-ProdReadOnly,Certify,2026-01-22,Needed for prod support
+CERT-2026Q1-005,Q1-2026,carol.white@contoso.com,bob.smith@contoso.com,AWS-DevAccess,Certify,2026-01-22,Cloud development
+CERT-2026Q1-006,Q1-2026,eve.davis@contoso.com,dave.brown@contoso.com,SAP-Viewer,Certify,2026-01-25,Financial reporting
+CERT-2026Q1-007,Q1-2026,eve.davis@contoso.com,dave.brown@contoso.com,PowerBI-User,Revoke,2026-01-25,No longer needed — switched to Tableau
+CERT-2026Q1-008,Q1-2026,frank.garcia@contoso.com,eve.davis@contoso.com,GRP-AP-Approver,Revoke,2026-01-28,SoD conflict — should not have approver role
+CERT-2026Q1-009,Q1-2026,frank.garcia@contoso.com,eve.davis@contoso.com,Concur-Approver-L1,,,"No response — pending auto-revoke"
+CERT-2026Q1-010,Q1-2026,henry.wilson@contoso.com,mia.robinson@contoso.com,GRP-IT,Revoke,2026-01-30,User terminated
+CERT-2026Q1-011,Q1-2026,henry.wilson@contoso.com,mia.robinson@contoso.com,ServiceNow-IT,Revoke,2026-01-30,User terminated

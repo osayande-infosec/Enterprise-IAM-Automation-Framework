@@ -1,0 +1,62 @@
+{
+  "tenant_id": "YOUR_AZURE_TENANT_ID",
+  "client_id": "YOUR_APP_CLIENT_ID",
+  "domain": "contoso.com",
+  "ad_ou_base": "OU=Users,DC=contoso,DC=com",
+  "provisioning": {
+    "enabled": true,
+    "dry_run": false,
+    "default_password_length": 16,
+    "require_password_change": true,
+    "enable_mfa": true,
+    "license_sku": "ENTERPRISEPACK"
+  },
+  "certification": {
+    "enabled": true,
+    "cycle": "quarterly",
+    "grace_period_days": 14,
+    "auto_revoke_uncertified": true,
+    "notification_email": "iam-governance@contoso.com"
+  },
+  "stale_account": {
+    "inactive_threshold_days": 90,
+    "warning_threshold_days": 60,
+    "exclude_service_accounts": true,
+    "service_account_prefix": ["svc-", "sa-", "app-"]
+  },
+  "sod_rules": [
+    {
+      "rule_id": "SOD-001",
+      "name": "AP Clerk / AP Approver Conflict",
+      "conflicting_roles": ["AP_Clerk", "AP_Approver"],
+      "severity": "critical",
+      "compensating_control": "Dual approval required for transactions >$10,000"
+    },
+    {
+      "rule_id": "SOD-002",
+      "name": "HR Admin / Payroll Admin Conflict",
+      "conflicting_roles": ["HR_Admin", "Payroll_Admin"],
+      "severity": "critical",
+      "compensating_control": "Quarterly audit review of HR payroll changes"
+    },
+    {
+      "rule_id": "SOD-003",
+      "name": "IT Admin / Security Auditor Conflict",
+      "conflicting_roles": ["IT_Admin", "Security_Auditor"],
+      "severity": "high",
+      "compensating_control": "Separate monitoring of admin activity logs"
+    },
+    {
+      "rule_id": "SOD-004",
+      "name": "Developer / Release Manager Conflict",
+      "conflicting_roles": ["Developer", "Release_Manager"],
+      "severity": "medium",
+      "compensating_control": "Change advisory board approval for all releases"
+    }
+  ],
+  "reporting": {
+    "output_dir": "reports_output",
+    "formats": ["markdown", "html"],
+    "include_timestamp": true
+  }
+}
