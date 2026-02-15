@@ -2,6 +2,22 @@
 
 Automated identity provisioning, access certification, and lifecycle management workflows using PowerShell and REST API integrations. Improves identity governance accuracy and reduces provisioning cycle time by 40%.
 
+## Why This Exists
+
+Most organizations have **Active Directory**, **Entra ID (Azure AD)**, and an **HR system** — but the processes connecting them are manual, inconsistent, and audit-prone:
+
+| Manual Process | Risk | What This Framework Does |
+|---|---|---|
+| IT receives an email to create a new user | Delays, missed steps, wrong group memberships | Automated JML (Joiner-Mover-Leaver) provisioning driven by HR feed data |
+| Managers approve access via ticket/email | No audit trail, no SoD checks, no expiry | Structured access certification campaigns with auto-revocation of uncertified access |
+| Someone notices an ex-employee still has access | Orphaned accounts, compliance violations | Automated stale account detection and deprovisioning based on configurable thresholds |
+| Audit asks "who has conflicting roles?" | Manual spreadsheet review across systems | SoD rule engine scans entitlements for toxic role combinations in real time |
+| Quarterly access review via spreadsheets | Incomplete coverage, no enforcement | Engine tracks certification responses, auto-revokes non-responses, generates audit reports |
+
+**This framework does not replace Entra ID or AD** — it automates the identity lifecycle workflows that sit between HR, IT, and governance. The provisioning engine reads from your HR source, computes deltas against AD/Entra, and executes create/modify/disable actions. The governance layer enforces policies (SoD rules, stale account thresholds, privileged role controls) that native directory services don't provide out of the box.
+
+**Who this is for:** Identity & Access Management teams, IT Security/GRC teams, and organizations preparing for SOX, SOC 2, or ISO 27001 audits that require demonstrable identity lifecycle controls.
+
 ## Architecture Overview
 
 ```
